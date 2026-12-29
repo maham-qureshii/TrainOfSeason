@@ -1,0 +1,2 @@
+Assets/AutumnSeason/** filter=lfs diff=lfs merge=lfs -text
+Assets/_SummerSeason/** filter=lfs diff=lfs merge=lfs -text
